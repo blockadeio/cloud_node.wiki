@@ -1,1 +1,1 @@
-Blockade is able to provide blocking capabilities within the Chrome browser by using a cloud backend controlled by trusted analysts. Blockade subscribes to the "serverless" concept and uses nothing but Amazon Web Services (AWS) for all its public functionality. This repository offers an alternative local instance that can be ran on any server with an Internet connection. To learn more about Blockade, visit the project page.
+Blockade is able to provide blocking capabilities within the Chrome browser by using a cloud backend controlled by trusted analysts. 
