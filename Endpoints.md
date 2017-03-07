@@ -44,5 +44,5 @@ Add indicators is an admin-based API to add indicators to the cloud node that ar
 ## Curl
 
     $ curl -X POST "http://localhost:5000/admin/add-indicators" \
-    --data '{"email": "info@blockade.io", "api_key": "foobar", "indicators": {["ece4ddec111e1111d98c8b69638e3e18"]}}' \
+    --data '{"email": "info@blockade.io", "api_key": "foobar", "indicators": ["ece4ddec111e1111d98c8b69638e3e18"]}' \
     -H "Content-Type: application/json"
